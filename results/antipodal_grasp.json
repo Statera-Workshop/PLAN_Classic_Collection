@@ -1,0 +1,12 @@
+{
+ "algorithm": "antipodal_grasp",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "stable grasps",
+ "value": 0.9875,
+ "reference": 0.47,
+ "better": "higher",
+ "passed": true,
+ "notes": "400 random convex and L-shaped parts with a noisy outline, friction 0.4; reference: across the short axis at the centre",
+ "runtime_s": 0.38
+}

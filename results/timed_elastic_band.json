@@ -1,0 +1,12 @@
+{
+ "algorithm": "timed_elastic_band",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "collision-free trajectories inside the limits",
+ "value": 1.0,
+ "reference": 0.24,
+ "better": "higher",
+ "passed": true,
+ "notes": "25 scenes with 4 disc obstacles, driven open loop, mean duration 7.9 s (straight line 7.1 s); reference: straight line",
+ "runtime_s": 27.79
+}

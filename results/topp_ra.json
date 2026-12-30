@@ -1,0 +1,12 @@
+{
+ "algorithm": "topp_ra",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean duration (s)",
+ "value": 3.757639274385326,
+ "reference": 6.772608476827871,
+ "better": "lower",
+ "passed": true,
+ "notes": "40 joint paths with 6 waypoints, limits used 100 %, largest difference to the known optimum on straight lines 0.00 %; reference: one time factor for a smooth start and stop",
+ "runtime_s": 2.44
+}

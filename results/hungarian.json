@@ -1,0 +1,12 @@
+{
+ "algorithm": "hungarian",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean travel distance of the fleet (m)",
+ "value": 292.7685054700453,
+ "reference": 321.3869400680223,
+ "better": "lower",
+ "passed": true,
+ "notes": "100 problems, 20 robots and 25 tasks, largest difference to the SciPy optimum 0e+00; reference: greedy",
+ "runtime_s": 0.07
+}

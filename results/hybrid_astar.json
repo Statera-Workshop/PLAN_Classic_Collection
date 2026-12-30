@@ -1,0 +1,12 @@
+{
+ "algorithm": "hybrid_astar",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "planning success",
+ "value": 0.7333333333333333,
+ "reference": 0.2,
+ "better": "higher",
+ "passed": true,
+ "notes": "15 problems, 0 invalid plans; reference: the direct Dubins curve is free",
+ "runtime_s": 10.07
+}

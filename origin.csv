@@ -1,0 +1,11 @@
+algorithm,original_repository,original_metric,original_value,value_with_this_code_same_problems,comparison
+astar,PLAN_Classic_AStar,planning success,1,1,same value
+cbs,PLAN_Classic_CBS,conflict-free solution rate,0.98,0.98,same value
+dijkstra,PLAN_Classic_Dijkstra,planning success,1,1,same value
+dstar_lite,PLAN_Classic_DStarLite,expansions / A* from scratch,0.5411,0.5411,same value
+hybrid_astar,PLAN_Classic_HybridAStar,planning success,0.73,0.73,same value
+orca,PLAN_Classic_ORCA,collision-free arrival rate (scenes),0.925,0.925,same value
+prm,PLAN_Classic_PRM,planning success,0.99,0.99,same value
+rrt,PLAN_Classic_RRT,planning success,1,1,same value
+rrt_star,PLAN_Classic_RRTStar,planning success,0.99,0.99,same value
+theta_star,PLAN_Classic_ThetaStar,path length / grid A*,0.9537,0.9537,same value

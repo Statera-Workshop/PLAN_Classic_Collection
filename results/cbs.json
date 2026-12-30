@@ -1,0 +1,12 @@
+{
+ "algorithm": "cbs",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "conflict-free solution rate",
+ "value": 0.9666666666666667,
+ "reference": 0.05,
+ "better": "higher",
+ "passed": true,
+ "notes": "60 problems, 8 robots on 12 x 12 cells, 0 invalid plans; reference: independent shortest paths",
+ "runtime_s": 2.08
+}

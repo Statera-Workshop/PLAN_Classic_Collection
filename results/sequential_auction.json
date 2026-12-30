@@ -1,0 +1,12 @@
+{
+ "algorithm": "sequential_auction",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "total travel distance (m)",
+ "value": 339.6412055858499,
+ "reference": 572.8110067568572,
+ "better": "lower",
+ "passed": true,
+ "notes": "60 problems, 5 robots and 25 tasks, every task assigned once; reference: nearest robot in order of arrival",
+ "runtime_s": 0.79
+}

@@ -1,0 +1,12 @@
+{
+ "algorithm": "sipp",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "safe arrival rate",
+ "value": 1.0,
+ "reference": 0.6333333333333333,
+ "better": "higher",
+ "passed": true,
+ "notes": "60 problems with 12 moving robots, 0 differences in arrival time to a full space-time search; reference: shortest path without looking at the others",
+ "runtime_s": 0.74
+}

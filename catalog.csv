@@ -1,0 +1,29 @@
+algorithm,name,type,family,function,sw_nodes,origin,metric,better,value,reference,verdict,seeds_passed,runtime_s,source
+antipodal_grasp,Antipodal grasp,algorithm,grasp planning,planning.grasp_planning,E11 E05,new,stable grasps,higher,0.9875,0.47,pass,5/5,0.38,algorithms/antipodal_grasp.py
+astar,A*,algorithm,grid search,planning.path_motion_planning,E09,PLAN_Classic_AStar,planning success,higher,1,0.38,pass,5/5,0.53,algorithms/astar.py
+auction,Auction assignment,algorithm,task assignment,interaction_coordination.multi_robot_coordination,F01,new,mean travel distance of the fleet (m),lower,292.8,321.4,pass,5/5,0.07,algorithms/auction.py
+behavior_tree,Behavior tree,algorithm,mission execution,planning.task_skill_planning,E08,new (NAV_Exec_BehaviorTree checks BehaviorTree.CPP),missions completed,higher,0.8267,0.03,pass,5/5,0.02,algorithms/behavior_tree.py
+cbs,Conflict-Based Search,algorithm,multi-robot path planning,interaction_coordination.multi_robot_coordination,F02,PLAN_Classic_CBS,conflict-free solution rate,higher,0.9667,0.05,pass,5/5,2.08,algorithms/cbs.py
+command_parser,Rule-based command parser,rule_based_comparator,command understanding,semantics.text_language,E18 F06,new,commands with correct intent and slots,higher,0.804,0.268,pass,5/5,0.04,algorithms/command_parser.py
+constant_motion_prediction,Constant-motion prediction,algorithm,motion prediction,prediction.trajectory_forecast,E06 F04,new (TRAJ_Baseline_KalmanCV stays the baseline for trajectory models),"mean error over 3 s (m), constant velocity",lower,0.7339,1.933,pass,5/5,0.38,algorithms/constant_motion_prediction.py
+dijkstra,Dijkstra,algorithm,grid search,planning.path_motion_planning,E09,PLAN_Classic_Dijkstra,planning success,higher,1,0.38,pass,5/5,1.21,algorithms/dijkstra.py
+dstar_lite,D* Lite,algorithm,grid search,planning.path_motion_planning,E09,PLAN_Classic_DStarLite,cell expansions / A* from scratch,lower,0.5561,1,pass,5/5,1.78,algorithms/dstar_lite.py
+exponential_smoothing,Exponential smoothing (Holt-Winters),algorithm,demand forecast,prediction.time_series_forecast,F04 F01,new,mean error of the next day (orders per hour),lower,2.964,4.152,pass,5/5,0.31,algorithms/exponential_smoothing.py
+hungarian,Hungarian assignment,algorithm,task assignment,interaction_coordination.multi_robot_coordination,F01 E03,new,mean travel distance of the fleet (m),lower,292.8,321.4,pass,5/5,0.07,algorithms/hungarian.py
+hybrid_astar,Hybrid A*,algorithm,grid search,planning.path_motion_planning,E09 E10,PLAN_Classic_HybridAStar,planning success,higher,0.7333,0.2,pass,5/5,10.07,algorithms/hybrid_astar.py
+milp_task_assignment,MILP task assignment,algorithm,task assignment,interaction_coordination.multi_robot_coordination,F01,new,mean cost (s driving + 5 x delay),lower,275.2,628.3,pass,5/5,6.21,algorithms/milp_task_assignment.py
+orca,ORCA,algorithm,multi-robot path planning,interaction_coordination.multi_robot_coordination,E10 F02,PLAN_Classic_ORCA,collision-free arrival rate (scenes),higher,0.8667,0,pass,5/5,2.83,algorithms/orca.py
+pibt,PIBT,algorithm,multi-robot path planning,interaction_coordination.multi_robot_coordination,F02,new,finished transport tasks,higher,558.3,8,pass,5/5,0.64,algorithms/pibt.py
+prioritized_planning,Prioritized planning,algorithm,multi-robot path planning,interaction_coordination.multi_robot_coordination,F02,new,conflict-free solution rate,higher,1,0,pass,5/5,1.06,algorithms/prioritized_planning.py
+prm,PRM,algorithm,sampling-based planning,planning.path_motion_planning,E09 E11,PLAN_Classic_PRM,planning success,higher,0.99,0.38,pass,5/5,2.82,algorithms/prm.py
+quintic_trajectory,Quintic trajectory,algorithm,trajectory timing,planning.path_motion_planning,E10 E11,new,mean peak jerk (m/s^3),lower,15.42,1768,pass,5/5,0.14,algorithms/quintic_trajectory.py
+rrt,RRT,algorithm,sampling-based planning,planning.path_motion_planning,E09 E11,PLAN_Classic_RRT,planning success,higher,1,0.38,pass,5/5,0.87,algorithms/rrt.py
+rrt_connect,RRT-Connect,algorithm,sampling-based planning,planning.path_motion_planning,E11,new (same problems as PLAN_Classic_OMPL),planning success,higher,0.9833,0.4,pass,5/5,23.65,algorithms/rrt_connect.py
+rrt_star,RRT*,algorithm,sampling-based planning,planning.path_motion_planning,E09 E11,PLAN_Classic_RRTStar,planning success,higher,1,0.32,pass,5/5,33.51,algorithms/rrt_star.py
+sequential_auction,Sequential single-item auction,algorithm,task assignment,interaction_coordination.multi_robot_coordination,F01,new,total travel distance (m),lower,339.6,572.8,pass,5/5,0.79,algorithms/sequential_auction.py
+sipp,SIPP,algorithm,multi-robot path planning,planning.path_motion_planning,E09 F02,new,safe arrival rate,higher,1,0.6333,pass,5/5,0.74,algorithms/sipp.py
+social_force,Social force model,algorithm,motion prediction,prediction.trajectory_forecast,E06 F04,new,people with a contact closer than 0.5 m,lower,0.09722,0.8514,pass,5/5,0.62,algorithms/social_force.py
+state_machine,Mission state machine,rule_based_comparator,mission execution,planning.task_skill_planning,E08,new,missions completed,higher,0.8333,0.03,pass,5/5,0.02,algorithms/state_machine.py
+theta_star,Theta*,algorithm,grid search,planning.path_motion_planning,E09,PLAN_Classic_ThetaStar,path length / grid A*,lower,0.9537,1,pass,5/5,0.67,algorithms/theta_star.py
+timed_elastic_band,Timed elastic band,algorithm,local planning,planning.path_motion_planning,E10,new,collision-free trajectories inside the limits,higher,1,0.24,pass,5/5,27.79,algorithms/timed_elastic_band.py
+topp_ra,TOPP-RA,algorithm,trajectory timing,planning.path_motion_planning,E10 E11,new,mean duration (s),lower,3.758,6.773,pass,5/5,2.44,algorithms/topp_ra.py

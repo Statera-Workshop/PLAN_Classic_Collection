@@ -1,0 +1,12 @@
+{
+ "algorithm": "milp_task_assignment",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean cost (s driving + 5 x delay)",
+ "value": 275.1962595448937,
+ "reference": 628.257376742627,
+ "better": "lower",
+ "passed": true,
+ "notes": "8 problems, 3 robots, 7 tasks with deadlines, abilities, one order rule and batteries; difference to all possible plans on 4 small problems 0.00 %; reference: greedy by deadline",
+ "runtime_s": 6.21
+}

@@ -1,0 +1,12 @@
+{
+ "algorithm": "prioritized_planning",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "conflict-free solution rate",
+ "value": 1.0,
+ "reference": 0.0,
+ "better": "higher",
+ "passed": true,
+ "notes": "40 problems, 15 robots on 16 x 16 cells, 0 invalid plans; reference: independent shortest paths",
+ "runtime_s": 1.06
+}

@@ -1,0 +1,12 @@
+{
+ "algorithm": "state_machine",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "missions completed",
+ "value": 0.8333333333333334,
+ "reference": 0.03,
+ "better": "higher",
+ "passed": true,
+ "notes": "300 missions of 3 deliveries with grasp failures and a battery, the same as for the behavior tree; reference: a fixed script",
+ "runtime_s": 0.02
+}

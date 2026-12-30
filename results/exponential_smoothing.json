@@ -1,0 +1,12 @@
+{
+ "algorithm": "exponential_smoothing",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean error of the next day (orders per hour)",
+ "value": 2.963893225870588,
+ "reference": 4.152083333333334,
+ "better": "lower",
+ "passed": true,
+ "notes": "20 simulated sites with two daily peaks and a trend, 14 days of data; reference: same hour of the last day",
+ "runtime_s": 0.31
+}

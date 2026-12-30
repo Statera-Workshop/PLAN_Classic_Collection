@@ -1,0 +1,5 @@
+name,package,repository,function,sw_nodes,metric,value,verdict,note
+OMPL,ompl (Python wheel),PLAN_Classic_OMPL,planning.path_motion_planning,E11,planning success,1,pass,rrt_connect.py is a small native version
+Smac state lattice,Nav2 (ROS 2),PLAN_Classic_SmacLattice,planning.path_motion_planning,E09,valid path rate,1,pass,hybrid_astar.py is the nearest native algorithm
+BehaviorTree.CPP,behaviortree_cpp (C++),NAV_Exec_BehaviorTree,"execution, not a classified function",E08,trees with identical ticks,1,pass,behavior_tree.py is a small native version
+MoveIt 2,moveit (ROS 2),NAV_Exec_MoveIt2,"integration, not a classified function",E11,valid plan rate,1,pass,

@@ -1,0 +1,12 @@
+{
+ "algorithm": "dstar_lite",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "cell expansions / A* from scratch",
+ "value": 0.5560520396376679,
+ "reference": 1.0,
+ "better": "lower",
+ "passed": true,
+ "notes": "40 unknown maps explored with a 5-cell sensor, goal reached 40/40, 0 cost mismatches; reference: A* at every replan",
+ "runtime_s": 1.78
+}

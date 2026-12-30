@@ -1,0 +1,12 @@
+{
+ "algorithm": "behavior_tree",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "missions completed",
+ "value": 0.8266666666666667,
+ "reference": 0.03,
+ "better": "higher",
+ "passed": true,
+ "notes": "300 missions of 3 deliveries with grasp failures and a battery; reference: a fixed script of the same skills",
+ "runtime_s": 0.02
+}

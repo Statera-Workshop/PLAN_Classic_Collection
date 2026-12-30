@@ -1,0 +1,12 @@
+{
+ "algorithm": "orca",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "collision-free arrival rate (scenes)",
+ "value": 0.8666666666666667,
+ "reference": 0.0,
+ "better": "higher",
+ "passed": true,
+ "notes": "15 scenes, 16 robots cross a circle, smallest centre distance 0.592 m (contact 0.6 m); reference: straight motion",
+ "runtime_s": 2.83
+}

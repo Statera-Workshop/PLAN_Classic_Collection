@@ -1,0 +1,5 @@
+# only for library_check.py
+networkx
+toppra
+ompl
+statsmodels

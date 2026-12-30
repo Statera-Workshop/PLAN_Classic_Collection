@@ -1,0 +1,12 @@
+{
+ "algorithm": "rrt",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "planning success",
+ "value": 1.0,
+ "reference": 0.38,
+ "better": "higher",
+ "passed": true,
+ "notes": "100 random maps, path length / A* = 1.285; reference: the straight line is free",
+ "runtime_s": 0.87
+}

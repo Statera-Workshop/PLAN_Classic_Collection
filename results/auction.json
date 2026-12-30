@@ -1,0 +1,12 @@
+{
+ "algorithm": "auction",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean travel distance of the fleet (m)",
+ "value": 292.7701935397446,
+ "reference": 321.3869400680223,
+ "better": "lower",
+ "passed": true,
+ "notes": "100 problems, 20 robots and 25 tasks, largest gap to the optimum 0.07 m (bound 1.00 m), 123 bids on average; reference: greedy",
+ "runtime_s": 0.07
+}

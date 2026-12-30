@@ -1,0 +1,12 @@
+{
+ "algorithm": "theta_star",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "path length / grid A*",
+ "value": 0.9536862853711564,
+ "reference": 1.0,
+ "better": "lower",
+ "passed": true,
+ "notes": "200 random maps, 0 unsolved maps or blocked segments; reference: 8-connected A*",
+ "runtime_s": 0.67
+}

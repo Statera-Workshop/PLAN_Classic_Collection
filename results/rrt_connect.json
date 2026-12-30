@@ -1,0 +1,12 @@
+{
+ "algorithm": "rrt_connect",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "planning success",
+ "value": 0.9833333333333333,
+ "reference": 0.4,
+ "better": "higher",
+ "passed": true,
+ "notes": "60 problems, planar arm with 6 joints among 5 discs, 0 invalid plans; reference: straight joint line",
+ "runtime_s": 23.65
+}

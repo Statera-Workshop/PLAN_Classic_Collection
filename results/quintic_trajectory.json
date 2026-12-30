@@ -1,0 +1,12 @@
+{
+ "algorithm": "quintic_trajectory",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean peak jerk (m/s^3)",
+ "value": 15.418692767659342,
+ "reference": 1768.149660301567,
+ "better": "lower",
+ "passed": true,
+ "notes": "50 paths with 6 waypoints, limits used 100 %; reference: cubic segments with the same times",
+ "runtime_s": 0.14
+}

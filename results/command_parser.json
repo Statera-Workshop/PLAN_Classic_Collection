@@ -1,0 +1,12 @@
+{
+ "algorithm": "command_parser",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "commands with correct intent and slots",
+ "value": 0.804,
+ "reference": 0.268,
+ "better": "higher",
+ "passed": true,
+ "notes": "500 sentences from 25 templates in English and Korean, some outside the rules, 75 % of the stop commands found; reference: keyword matching",
+ "runtime_s": 0.04
+}

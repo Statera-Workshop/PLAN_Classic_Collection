@@ -1,0 +1,12 @@
+{
+ "algorithm": "constant_motion_prediction",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean error over 3 s (m), constant velocity",
+ "value": 0.733932994043093,
+ "reference": 1.9329836034358228,
+ "better": "lower",
+ "passed": true,
+ "notes": "1000 simulated tracks; constant acceleration 0.35 m, constant turn rate 0.48 m; reference: standing still",
+ "runtime_s": 0.38
+}

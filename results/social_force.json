@@ -1,0 +1,12 @@
+{
+ "algorithm": "social_force",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "people with a contact closer than 0.5 m",
+ "value": 0.09722222222222224,
+ "reference": 0.8513888888888886,
+ "better": "lower",
+ "passed": true,
+ "notes": "60 simulated corridor meetings of 12 people; mean difference to an ORCA crowd 0.99 m (straight 0.32 m); not compared with recorded people; reference: everybody walks straight",
+ "runtime_s": 0.62
+}
